@@ -1,0 +1,8 @@
+class,lower_pct,upper_pct,control,routine
+Under 12-18,-18,-12,2,7
+Under 5-11,-11,-5,4,4
+Under 1-4,-4,-1,6,9
+None,0,0,15,61
+Over 1-4,1,4,1,10
+Over 5-11,5,11,0,4
+Over 12-18,12,18,0,2

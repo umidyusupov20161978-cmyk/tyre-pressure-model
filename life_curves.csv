@@ -1,0 +1,15 @@
+curve,deviation_pct,life_loss_pct
+guide,-30,50
+guide,-20,25
+guide,-10,10
+guide,0,0
+guide,10,5
+guide,20,10
+guide,30,20
+mine_chart,-30,50
+mine_chart,-20,26
+mine_chart,-10,10
+mine_chart,0,0
+mine_chart,10,6.5
+mine_chart,20,10
+mine_chart,30,20
